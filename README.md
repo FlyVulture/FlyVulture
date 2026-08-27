@@ -4,7 +4,7 @@
   <li>Years of programming experience: 2 Years🤓</li>
   <li>Nationality: Venezuelan🇻🇪</li>
   <li>Age: 17</li>
-  <li>Front-End Developer👨‍💻</li>
+  <li>Full-Stack Developer👨‍💻</li>
   <li>English proficiency: B1 🙋‍♂️</li>
 </ul>
 
@@ -17,9 +17,12 @@
 
 ### Back-End Development
 ![PYTHON](https://img.shields.io/badge/Python-214FAA?style=for-the-badge&logo=PYTHON&logoColor=yellow)
-![PYTHON](https://img.shields.io/badge/POO-214FAA?style=for-the-badge&logo=PYTHON&logoColor=yellow)
 ![Kotlin](https://img.shields.io/badge/Kotlin-3903fc?style=for-the-badge&logo=kotlin&logoColor=orange)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-214FAA?style=for-the-badge&logoColor=yellow)
+
+### Databases
+
+![IndexedDB](https://img.shields.io/badge/IndexedDB-E34F26?style=for-the-badge&logo=indexeddb&logoColor=white)
 
 ### Frameworks
 ![React](https://img.shields.io/badge/React-4182EE?style=for-the-badge&logo=react&logoColor=white)
@@ -41,6 +44,7 @@
 ## Coding practices
 
 <ul>
+  <li>POO (Python)</li>
   <li>S-O-L-I-D (Python)</li>
   <li>BEM (CSS) 🌀</li>
 </ul>
