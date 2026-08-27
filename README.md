@@ -56,5 +56,3 @@
 
 ### Portfolio Web 🌐:
 <a href="https://juandev-web.netlify.app/">Juan Jiménez | Front-End Developer</a>
-- ⚡ Fun fact: ...
--->
