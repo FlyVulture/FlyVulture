@@ -77,4 +77,3 @@ Inglés **B2-C1 (self-assessed)**.
 ## 📫 Contacto
 - 📧 juancoa851@gmail.com
 - 🐙 [GitHub](https://github.com/FlyVulture)
-- 💼 [LinkedIn](https://linkedin.com/in/tu-usuario) ← *pendiente*
