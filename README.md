@@ -17,8 +17,12 @@
 
 ### Back-End Development
 ![PYTHON](https://img.shields.io/badge/Python-214FAA?style=for-the-badge&logo=PYTHON&logoColor=yellow)
-![Kotlin](https://img.shields.io/badge/Kotlin-3903fc?style=for-the-badge&logo=kotlin&logoColor=orange)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-214FAA?style=for-the-badge&logoColor=yellow)
+
+### Mobile Development
+
+![Kotlin](https://img.shields.io/badge/Kotlin-3903fc?style=for-the-badge&logo=kotlin&logoColor=orange)
+![Flutter](https://img.shields.io/badge/Flutter-08589C?style=for-the-badge&logo=flutter&logoColor=44D1FD)
 
 ### Databases
 
