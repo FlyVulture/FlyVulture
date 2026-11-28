@@ -58,7 +58,7 @@
 ## Contact me
 
 ### Email✉️:
-<p>juandreskid7@gmail.com</p>
+<p>juancoa851@gmail.com</p>
 
 ### Portfolio Web 🌐:
 <a href="https://juandev-web.netlify.app/">Juan Jiménez | Front-End Developer</a>
