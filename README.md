@@ -23,7 +23,7 @@
 ### Databases
 
 ![IndexedDB](https://img.shields.io/badge/IndexedDB-E34F26?style=for-the-badge&logo=indexeddb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-#90D4F4?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-90D4F4?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Frameworks
 ![React](https://img.shields.io/badge/React-4182EE?style=for-the-badge&logo=react&logoColor=white)
